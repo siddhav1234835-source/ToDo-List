@@ -352,7 +352,7 @@ Run the application again:
 Verify that the previously saved tasks are still displayed.
 This confirms that the persistent storage functionality is working correctly.
 
-## 🛡️ Error Handling
+## Error Handling
 The application includes input validation and error handling.
 
 ### Empty Task
@@ -403,9 +403,7 @@ Example:
     }
 
 ### Functions
-
 Functions are used to separate different parts of the application.
-
 Examples include:
 
     load_tasks()
