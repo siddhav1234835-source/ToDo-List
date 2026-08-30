@@ -181,7 +181,7 @@ Exception handling is used to prevent the application from crashing because of i
 ### Datetime
 The datetime module is used to validate task due dates.
 
-## 📁 Project Structure
+## Project Structure
 
     Task-2-ToDo-List/
     │
